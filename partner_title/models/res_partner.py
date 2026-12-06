@@ -13,7 +13,6 @@ class ResPartner(models.Model):
         ondelete="restrict",
         compute="_compute_title_id",
         store=True,
-        precompute=True,
         readonly=False,
     )
     # Field 'name_with_title' can be very useful in reports

@@ -14,10 +14,10 @@
     "website": "https://github.com/OCA/partner-contact",
     "depends": ["base"],
     "data": [
+        "security/ir.access.csv",
         "views/res_partner_title.xml",
         "views/res_partner.xml",
         "data/res_partner_title.xml",
-        "security/ir.access.csv",
     ],
     "demo": ["demo/res_partner.xml"],
     "installable": True,

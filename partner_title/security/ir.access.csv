@@ -3,3 +3,4 @@ access_res_partner_title_user_read,Read access on title for Employees,res.partne
 access_res_partner_title_portal_read,Read access on title to Portal group,res.partner.title,base.group_portal,r,
 access_res_partner_title_public_read,Read access on title to Public group,res.partner.title,base.group_public,r,
 access_res_partner_title_partner_manager_full,Full access on title to Partner Manager,res.partner.title,base.group_partner_manager,crud,
+access_res_partner_title_system_full,Full access on title to Admin,res.partner.title,base.group_system,crud,
